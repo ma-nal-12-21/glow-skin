@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GlowSkin atelier dashboard for products, orders and customers.">
+  <title>Atelier dashboard | GlowSkin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/css/responsive.css">
+</head>
+
+<body class="page-admin">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span class="announcement__aside">Complimentary shipping over $50</span>
+      <span class="announcement__center">15% off your first ritual — code <em>GLOW15</em></span>
+      <span class="announcement__aside">Free 30-day returns</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <button class="icon-btn nav-toggle" type="button" aria-label="Open menu" data-open-menu>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+
+      <a class="brand" href="index.html" aria-label="GlowSkin home">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span>
+          <span class="brand__name">GlowSkin</span>
+          <span class="brand__tag">Skin Atelier</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="serums.html">Serums</a>
+        <a href="daily-care.html">Daily Care</a>
+        <a href="lip-care.html">Lip Care</a>
+        <a href="hair-care.html">Hair Care</a>
+        <a href="bundles.html">Bundles</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search" data-open-search>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Open shopping bag" data-open-bag>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 8h12l1 13H5L6 8Z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+          <span class="bag-count" data-bag-count data-empty="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="account.html">Account</a>
+      <span class="sep">/</span>
+      <span aria-current="page">Atelier</span>
+    </nav>
+
+    <header class="page-hero container">
+      <p class="eyebrow">Atelier</p>
+      <h1>Dashboard</h1>
+      <p class="page-hero__lede">Manage the collection, orders and customers. Permissions are enforced by the store database, not by this page.</p>
+    </header>
+
+    <section class="section section--tight" aria-label="Atelier dashboard">
+      <div class="container admin-shell">
+
+        <div class="account-notice" data-admin-demo hidden>
+          <strong>Local demo mode</strong>
+          <p>The store database is not connected, so there is nothing to administer yet. Configure <code>Assets/js/config.js</code> and run the setup SQL first.</p>
+        </div>
+
+        <div class="checkout-auth admin-gate" data-admin-gate hidden>
+          <span class="checkout-auth__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="4" y="10" width="16" height="10" rx="1.5" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
+          </span>
+          <div>
+            <strong data-admin-gate-title>Administrator access required</strong>
+            <p data-admin-gate-copy>Sign in with an administrator account to open the dashboard. <a href="account.html">Go to account</a></p>
+          </div>
+        </div>
+
+        <p class="form-note admin-flash" data-admin-flash role="status" hidden></p>
+
+        <div data-admin-app hidden>
+          <div class="admin-stats">
+            <div class="admin-stat">
+              <span>Products</span>
+              <strong data-admin-stat-products>0</strong>
+            </div>
+            <div class="admin-stat">
+              <span>Orders</span>
+              <strong data-admin-stat-orders>0</strong>
+            </div>
+            <div class="admin-stat">
+              <span>Customers</span>
+              <strong data-admin-stat-customers>0</strong>
+            </div>
+            <div class="admin-stat">
+              <span>Open orders</span>
+              <strong data-admin-stat-open>0</strong>
+            </div>
+          </div>
+
+          <div class="admin-tabs" role="tablist" aria-label="Dashboard sections">
+            <button class="admin-tab is-active" type="button" role="tab" aria-selected="true" data-admin-tab="products">Products</button>
+            <button class="admin-tab" type="button" role="tab" aria-selected="false" data-admin-tab="orders">Orders</button>
+            <button class="admin-tab" type="button" role="tab" aria-selected="false" data-admin-tab="customers">Customers</button>
+          </div>
+
+          <section class="admin-panel" data-admin-panel="products" role="tabpanel">
+            <header class="admin-toolbar">
+              <input type="search" class="admin-search" placeholder="Search products…" aria-label="Search products" data-admin-product-search>
+              <button class="btn btn--dark btn--small" type="button" data-admin-new>New product</button>
+            </header>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th class="admin-table__actions">Actions</th></tr>
+                </thead>
+                <tbody data-admin-products></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="admin-panel" data-admin-panel="orders" role="tabpanel" hidden>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr><th>Order</th><th>Date</th><th>Customer</th><th>Total</th><th>Payment</th><th>Status</th></tr>
+                </thead>
+                <tbody data-admin-orders></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="admin-panel" data-admin-panel="customers" role="tabpanel" hidden>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr><th>Customer</th><th>Email</th><th>Phone</th><th>Role</th><th>Joined</th></tr>
+                </thead>
+                <tbody data-admin-customers></tbody>
+              </table>
+            </div>
+          </section>
+
+          <form class="admin-editor" data-admin-product-form hidden novalidate>
+            <header class="admin-editor__head">
+              <div>
+                <p class="eyebrow eyebrow--plain" data-admin-editor-kicker>New product</p>
+                <h2 data-admin-editor-title>Add a formula</h2>
+              </div>
+              <button class="icon-btn" type="button" aria-label="Close editor" data-admin-close>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 6l12 12M18 6 6 18" /></svg>
+              </button>
+            </header>
+
+            <div class="field-grid admin-editor__grid">
+              <div class="field">
+                <label for="admin-name">Name</label>
+                <input id="admin-name" name="name" type="text" required>
+              </div>
+              <div class="field">
+                <label for="admin-id">Product ID</label>
+                <input id="admin-id" name="id" type="text" placeholder="generated-from-name" required>
+                <span class="field__hint">Lowercase letters, numbers and dashes. Cannot change later.</span>
+              </div>
+              <div class="field">
+                <label for="admin-category">Collection</label>
+                <select id="admin-category" name="category">
+                  <option value="skincare">Skincare</option>
+                  <option value="serums">Serums</option>
+                  <option value="daily-care">Daily Care</option>
+                  <option value="lip-care">Lip Care</option>
+                  <option value="hair-care">Hair Care</option>
+                  <option value="bundles">Bundles</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="admin-size">Size</label>
+                <input id="admin-size" name="size" type="text" placeholder="30 ml">
+              </div>
+              <div class="field">
+                <label for="admin-price">Price</label>
+                <input id="admin-price" name="price" type="number" min="0" step="0.01" required>
+              </div>
+              <div class="field">
+                <label for="admin-original">Original price <span class="field__optional">optional</span></label>
+                <input id="admin-original" name="original_price" type="number" min="0" step="0.01">
+              </div>
+              <div class="field">
+                <label for="admin-stock">Stock quantity</label>
+                <input id="admin-stock" name="stock_quantity" type="number" min="0" step="1" required>
+              </div>
+              <div class="field">
+                <label for="admin-rating">Rating</label>
+                <input id="admin-rating" name="rating" type="number" min="0" max="5" step="0.1" value="4.8">
+              </div>
+              <div class="field">
+                <label for="admin-reviews">Review count</label>
+                <input id="admin-reviews" name="review_count" type="number" min="0" step="1" value="0">
+              </div>
+              <div class="field">
+                <label for="admin-skin">Skin type</label>
+                <input id="admin-skin" name="skin_type" type="text" placeholder="All skin types">
+              </div>
+              <div class="field field--full">
+                <label for="admin-short">Short description</label>
+                <input id="admin-short" name="short_description" type="text" maxlength="160">
+              </div>
+              <div class="field field--full">
+                <label for="admin-desc">Description</label>
+                <textarea id="admin-desc" name="description" rows="4"></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="admin-images">Images <span class="field__optional">one URL per line</span></label>
+                <textarea id="admin-images" name="images" rows="3"></textarea>
+                <div class="admin-upload">
+                  <input id="admin-upload" type="file" accept="image/*" data-admin-upload>
+                  <span>Upload to the product bucket — a public URL is added above.</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="admin-ingredients">Ingredients <span class="field__optional">comma separated</span></label>
+                <textarea id="admin-ingredients" name="ingredients" rows="2"></textarea>
+              </div>
+              <div class="field">
+                <label for="admin-benefits">Benefits <span class="field__optional">one per line</span></label>
+                <textarea id="admin-benefits" name="benefits" rows="2"></textarea>
+              </div>
+              <label class="admin-check"><input type="checkbox" name="bestseller"> Bestseller</label>
+              <label class="admin-check"><input type="checkbox" name="is_new"> New arrival</label>
+              <label class="admin-check"><input type="checkbox" name="active" checked> Active (visible in store)</label>
+            </div>
+
+            <footer class="admin-editor__foot">
+              <button class="btn btn--dark btn--small" type="submit" data-admin-save>Save product</button>
+              <button class="btn btn--ghost btn--small" type="button" data-admin-close>Cancel</button>
+            </footer>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="GlowSkin home">
+            <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+              <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+              <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+              <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+            </svg>
+            <span>
+              <span class="brand__name">GlowSkin</span>
+              <span class="brand__tag">Skin Atelier</span>
+            </span>
+          </a>
+          <p class="site-footer__blurb">Considered skincare, composed in small batches for luminous, healthy-looking skin — and the quiet pleasure of a daily ritual.</p>
+          <div class="site-footer__badges">
+            <span>Dermatologist tested</span>
+            <span>Cruelty free</span>
+            <span>Clean formulas</span>
+          </div>
+        </div>
+
+        <div>
+          <h3>Shop</h3>
+          <ul class="site-footer__links">
+            <li><a href="skincare.html">Skincare</a></li>
+            <li><a href="serums.html">Serums</a></li>
+            <li><a href="daily-care.html">Daily Care</a></li>
+            <li><a href="lip-care.html">Lip Care</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="bundles.html">Bundles</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html#bestsellers">Bestsellers</a></li>
+            <li><a href="index.html#ritual">The daily ritual</a></li>
+            <li><a href="index.html#new-arrivals">New arrivals</a></li>
+            <li><a href="index.html#glow-club">The Glow Club</a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__care">
+          <h3>Client care</h3>
+          <p>Complimentary shipping over $50, with 30-day returns on every order.</p>
+          <a class="mail" href="mailto:care@glowskin.com">care@glowskin.com</a>
+          <p class="site-footer__hours">Monday–Friday · 9–17 CET</p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© 2026 GlowSkin. All rights reserved.</span>
+        <span>Considered skincare, made for the daily ritual.</span>
+        <a href="#main" data-to-top>Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <div class="backdrop" data-close-panels></div>
+
+  <div class="search-panel" data-search-panel role="dialog" aria-modal="true" aria-label="Search" inert>
+    <div class="search-panel__inner">
+      <div class="search-panel__bar">
+        <p class="eyebrow eyebrow--plain">Search GlowSkin</p>
+        <button class="icon-btn" type="button" data-close-panels aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        <input type="search" placeholder="Search formulas, ingredients, concerns…" aria-label="Search products" data-search-input data-autofocus>
+      </div>
+      <div class="search-hints">
+        <span>Try</span>
+        <button type="button" data-search-term="Vitamin C">Vitamin C</button>
+        <button type="button" data-search-term="Hydration">Hydration</button>
+        <button type="button" data-search-term="Niacinamide">Niacinamide</button>
+        <button type="button" data-search-term="Lip care">Lip care</button>
+        <button type="button" data-search-term="Bundles">Bundles</button>
+      </div>
+      <p class="search-count" data-search-count aria-live="polite"></p>
+      <div class="search-results" data-search-results></div>
+      <div class="search-empty" data-search-empty hidden>
+        <strong>No formulas found</strong>
+        <p>Try a different ingredient or concern — or explore the full collection.</p>
+        <a class="link-arrow" href="skincare.html">Shop all skincare <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="bag-drawer" data-bag-drawer role="dialog" aria-modal="true" aria-label="Shopping bag" inert>
+    <div class="bag-drawer__head">
+      <h2>Your Bag <span data-bag-count-label>0</span></h2>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <div class="bag-drawer__body" data-bag-items></div>
+    <div class="bag-drawer__foot" data-bag-foot>
+      <div class="ship-meter">
+        <p data-ship-text></p>
+        <div class="ship-meter__track"><div class="ship-meter__fill" data-ship-fill></div></div>
+      </div>
+      <div class="bag-subtotal"><span>Subtotal</span><strong data-bag-subtotal>$0</strong></div>
+      <p class="bag-note">Shipping is calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <div class="mobile-menu" data-mobile-menu role="dialog" aria-modal="true" aria-label="Menu" inert>
+    <div class="mobile-menu__head">
+      <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span class="brand__name">GlowSkin</span>
+      </span>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close menu" data-autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <button class="mobile-menu__search" type="button" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+      Search the collection
+    </button>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="index.html">Home <small>01</small></a>
+      <a href="skincare.html">Skincare <small>02</small></a>
+      <a href="serums.html">Serums <small>03</small></a>
+      <a href="daily-care.html">Daily Care <small>04</small></a>
+      <a href="lip-care.html">Lip Care <small>05</small></a>
+      <a href="hair-care.html">Hair Care <small>06</small></a>
+      <a href="bundles.html">Bundles <small>07</small></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span>Complimentary shipping over $50</span>
+      <a href="mailto:care@glowskin.com">care@glowskin.com</a>
+    </div>
+  </div>
+  <script src="Assets/js/config.js"></script>
+  <script src="Assets/vendor/supabase.js"></script>
+  <script src="Assets/js/backend.js"></script>
+  <script src="Assets/js/boot.js"></script>
+</body>
+
+</html>

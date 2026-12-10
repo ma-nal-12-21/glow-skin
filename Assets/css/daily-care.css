@@ -1,0 +1,13 @@
+/* Daily care — warm sand accent */
+
+.page-daily .collection-hero__media {
+  background: var(--sand);
+}
+
+.page-daily .collection-hero__media img {
+  object-position: center 45%;
+}
+
+.page-daily .benefit__num {
+  color: var(--gold);
+}

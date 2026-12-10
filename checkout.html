@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A considered demo checkout — delivery, coupons and order review. No payment is collected.">
+  <title>Checkout | GlowSkin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/css/responsive.css">
+</head>
+
+<body class="page-checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span class="announcement__aside">Complimentary shipping over $50</span>
+      <span class="announcement__center">15% off your first ritual — code <em>GLOW15</em></span>
+      <span class="announcement__aside">Free 30-day returns</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <button class="icon-btn nav-toggle" type="button" aria-label="Open menu" data-open-menu>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+
+      <a class="brand" href="index.html" aria-label="GlowSkin home">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span>
+          <span class="brand__name">GlowSkin</span>
+          <span class="brand__tag">Skin Atelier</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="serums.html">Serums</a>
+        <a href="daily-care.html">Daily Care</a>
+        <a href="lip-care.html">Lip Care</a>
+        <a href="hair-care.html">Hair Care</a>
+        <a href="bundles.html">Bundles</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search" data-open-search>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Open shopping bag" data-open-bag>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 8h12l1 13H5L6 8Z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+          <span class="bag-count" data-bag-count data-empty="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <main id="main">
+
+    <nav class="breadcrumbs container" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="cart.html">Bag</a>
+      <span class="sep">/</span>
+      <span aria-current="page">Checkout</span>
+    </nav>
+
+    <header class="page-hero container">
+      <p class="eyebrow">Demo checkout</p>
+      <h1>Checkout</h1>
+      <p class="page-hero__lede">A few final details, then your ritual is reserved. This is a simulated checkout — no payment is taken and no order is fulfilled.</p>
+    </header>
+
+    <section class="section section--tight" aria-label="Checkout">
+      <div class="container">
+
+        <div class="cart-empty checkout-empty" data-checkout-empty hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true">
+            <path d="M6 8h12l1 13H5L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <p class="eyebrow eyebrow--plain">Nothing to check out</p>
+          <h2>Your bag is empty.</h2>
+          <p>Add a formula you love, then return here to complete your demo order.</p>
+          <a class="btn btn--dark" href="skincare.html">Explore skincare <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg></a>
+        </div>
+
+        <div class="checkout-layout" data-checkout hidden>
+          <form class="checkout-form" data-checkout-form novalidate>
+            <div class="checkout-auth" data-checkout-auth hidden>
+              <span class="checkout-auth__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="3.4" /><path d="M5 20c.8-3.7 3.5-5.6 7-5.6s6.2 1.9 7 5.6" /></svg>
+              </span>
+              <div>
+                <strong>Sign in to place your order</strong>
+                <p>Orders are tied to your account so you can track them. Your bag will be kept. <a href="account.html">Sign in or create an account</a></p>
+              </div>
+            </div>
+            <div class="checkout-alert" data-checkout-alert role="alert" hidden></div>
+
+            <section class="checkout-card" aria-labelledby="checkout-contact">
+              <div class="checkout-card__head">
+                <span class="checkout-card__num" aria-hidden="true">01</span>
+                <div>
+                  <h2 id="checkout-contact">Contact</h2>
+                  <p>Used for your order confirmation and delivery updates.</p>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field field--full">
+                  <label for="co-name">Full name</label>
+                  <input id="co-name" name="fullName" type="text" autocomplete="name" placeholder="Ava Laurent" aria-describedby="co-name-error">
+                  <p class="field__error" id="co-name-error" data-error-for="fullName"></p>
+                </div>
+                <div class="field">
+                  <label for="co-email">Email</label>
+                  <input id="co-email" name="email" type="email" autocomplete="email" placeholder="ava@example.com" aria-describedby="co-email-error">
+                  <p class="field__error" id="co-email-error" data-error-for="email"></p>
+                </div>
+                <div class="field">
+                  <label for="co-phone">Phone</label>
+                  <input id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 1234" aria-describedby="co-phone-error">
+                  <p class="field__error" id="co-phone-error" data-error-for="phone"></p>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-card" aria-labelledby="checkout-shipping">
+              <div class="checkout-card__head">
+                <span class="checkout-card__num" aria-hidden="true">02</span>
+                <div>
+                  <h2 id="checkout-shipping">Shipping address</h2>
+                  <p>Where your demo parcel would be sent.</p>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field field--full">
+                  <label for="co-country">Country</label>
+                  <select id="co-country" name="country" autocomplete="country">
+                    <option value="US" selected>United States</option>
+                    <option value="CA">Canada</option>
+                    <option value="GB">United Kingdom</option>
+                    <option value="AU">Australia</option>
+                    <option value="DE">Germany</option>
+                    <option value="FR">France</option>
+                    <option value="NL">Netherlands</option>
+                    <option value="SE">Sweden</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="co-street">Street address</label>
+                  <input id="co-street" name="street" type="text" autocomplete="address-line1" placeholder="24 Rosewood Lane" aria-describedby="co-street-error">
+                  <p class="field__error" id="co-street-error" data-error-for="street"></p>
+                </div>
+                <div class="field field--full">
+                  <label for="co-apt">Apartment or building <span class="field__optional">Optional</span></label>
+                  <input id="co-apt" name="apt" type="text" autocomplete="address-line2" placeholder="Apartment 3B" aria-describedby="co-apt-error">
+                  <p class="field__error" id="co-apt-error" data-error-for="apt"></p>
+                </div>
+                <div class="field">
+                  <label for="co-city">City</label>
+                  <input id="co-city" name="city" type="text" autocomplete="address-level2" placeholder="New York" aria-describedby="co-city-error">
+                  <p class="field__error" id="co-city-error" data-error-for="city"></p>
+                </div>
+                <div class="field">
+                  <label for="co-state">State / Province</label>
+                  <input id="co-state" name="state" type="text" autocomplete="address-level1" placeholder="NY" aria-describedby="co-state-error">
+                  <p class="field__error" id="co-state-error" data-error-for="state"></p>
+                </div>
+                <div class="field">
+                  <label for="co-postal">Postal code</label>
+                  <input id="co-postal" name="postal" type="text" autocomplete="postal-code" placeholder="10001" aria-describedby="co-postal-error co-postal-hint">
+                  <p class="field__hint" id="co-postal-hint" data-postal-hint>Example: 10001</p>
+                  <p class="field__error" id="co-postal-error" data-error-for="postal"></p>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-card" aria-labelledby="checkout-delivery">
+              <div class="checkout-card__head">
+                <span class="checkout-card__num" aria-hidden="true">03</span>
+                <div>
+                  <h2 id="checkout-delivery">Delivery</h2>
+                  <p>Arrival dates are demo estimates only.</p>
+                </div>
+              </div>
+              <div class="option-grid" role="radiogroup" aria-label="Delivery method">
+                <label class="option-card">
+                  <input type="radio" name="delivery" value="standard" data-delivery checked>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                  <span class="option-card__body">
+                    <span class="option-card__top"><strong>Standard delivery</strong><span class="option-card__price" data-standard-price>$6.95</span></span>
+                    <span class="option-card__meta">Arrives <span data-standard-eta>in 3–5 business days</span></span>
+                    <span class="option-card__note" data-standard-note>Complimentary over $50</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="delivery" value="express" data-delivery>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                  <span class="option-card__body">
+                    <span class="option-card__top"><strong>Express delivery</strong><span class="option-card__price">$14.95</span></span>
+                    <span class="option-card__meta">Arrives <span data-express-eta>in 1–2 business days</span></span>
+                    <span class="option-card__note">Priority dispatch · tracked</span>
+                  </span>
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-card" aria-labelledby="checkout-payment">
+              <div class="checkout-card__head">
+                <span class="checkout-card__num" aria-hidden="true">04</span>
+                <div>
+                  <h2 id="checkout-payment">Payment</h2>
+                  <p>Simulated methods only — nothing is charged.</p>
+                </div>
+              </div>
+              <div class="option-grid option-grid--pay" role="radiogroup" aria-label="Payment method">
+                <label class="option-card option-card--pay">
+                  <input type="radio" name="payment" value="cod" data-payment checked>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                  <span class="option-card__body">
+                    <span class="option-card__top"><strong>Cash on delivery</strong></span>
+                    <span class="option-card__meta">Nothing collected in this demo</span>
+                  </span>
+                </label>
+                <label class="option-card option-card--pay">
+                  <input type="radio" name="payment" value="card" data-payment>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                  <span class="option-card__body">
+                    <span class="option-card__top"><strong>Card payment</strong></span>
+                    <span class="option-card__meta">Demo interface · no card fields</span>
+                  </span>
+                </label>
+                <label class="option-card option-card--pay">
+                  <input type="radio" name="payment" value="transfer" data-payment>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                  <span class="option-card__body">
+                    <span class="option-card__top"><strong>Bank transfer</strong></span>
+                    <span class="option-card__meta">Demo bank details only</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="payment-panel" data-payment-panel="cod">
+                <p class="payment-panel__title">Pay on arrival</p>
+                <p>This demo order records “cash on delivery”. No courier will arrive and no money will be collected.</p>
+              </div>
+
+              <div class="payment-panel" data-payment-panel="card" hidden>
+                <div class="demo-card" aria-hidden="true">
+                  <span class="demo-card__brand">GlowSkin</span>
+                  <span class="demo-card__chip"></span>
+                  <p class="demo-card__number">4242&nbsp;&nbsp;4242&nbsp;&nbsp;4242&nbsp;&nbsp;4242</p>
+                  <div class="demo-card__row"><span>DEMO CARDHOLDER</span><span>12 / 30</span></div>
+                </div>
+                <div class="payment-panel__copy">
+                  <p class="payment-panel__title">Card payment — demo interface</p>
+                  <p>No card fields are collected. No card details are stored and no charge is made.</p>
+                </div>
+              </div>
+
+              <div class="payment-panel" data-payment-panel="transfer" hidden>
+                <dl class="demo-bank">
+                  <div><dt>Bank</dt><dd>Demo Bank of GlowSkin</dd></div>
+                  <div><dt>Account</dt><dd>0000 0000</dd></div>
+                  <div><dt>Reference</dt><dd>Your demo order number</dd></div>
+                </dl>
+                <div class="payment-panel__copy">
+                  <p class="payment-panel__title">Bank transfer — demo only</p>
+                  <p>These details are for display only. Do not send a transfer — nothing is owed.</p>
+                </div>
+              </div>
+
+              <p class="checkout-card__note">No payment information is collected, transmitted or stored anywhere on this site.</p>
+            </section>
+
+            <div class="checkout-submit">
+              <button class="btn btn--dark btn--block" type="submit" data-place-order>
+                Place demo order <span data-order-button-total>—</span>
+              </button>
+              <p class="checkout-submit__note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="1.5"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10"/></svg> Your demo order is saved on this device. No payment is processed and no shipment is arranged.</p>
+            </div>
+          </form>
+
+          <aside class="checkout-summary" data-checkout-summary aria-label="Order summary">
+            <button class="checkout-summary__toggle" type="button" data-summary-toggle aria-expanded="false" aria-controls="checkout-summary-panel">
+              <span>Order summary <em data-summary-count-label></em></span>
+              <strong data-summary-toggle-total>$0</strong>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+
+            <div class="checkout-summary__panel" id="checkout-summary-panel" data-summary-panel>
+              <div class="checkout-summary__head">
+                <p class="eyebrow">Order summary</p>
+                <a class="link-arrow" href="cart.html">Edit bag</a>
+              </div>
+
+              <div class="checkout-items" data-checkout-items></div>
+
+              <form class="promo" data-checkout-promo>
+                <label class="promo__label" for="checkout-promo">Coupon</label>
+                <div class="promo__row">
+                  <input id="checkout-promo" type="text" name="coupon" placeholder="WELCOME10" autocomplete="off" data-checkout-promo-input>
+                  <button class="btn btn--ghost btn--small" type="submit">Apply</button>
+                </div>
+                <p class="promo__msg" data-checkout-promo-msg aria-live="polite"></p>
+                <p class="promo__hint">One code per order · WELCOME10 10% · GLOW15 15% · FREESHIP free delivery</p>
+              </form>
+
+              <div class="summary-row summary-row--credit" data-checkout-discount-row hidden>
+                <span>
+                  Coupon
+                  <span class="summary-tag" data-checkout-coupon-code></span>
+                  <button type="button" class="summary-remove" data-checkout-clear-coupon>Remove</button>
+                </span>
+                <span data-checkout-discount>−$0</span>
+              </div>
+
+              <div class="summary-row">
+                <span data-checkout-ship-label>Standard delivery</span>
+                <span data-checkout-shipping>—</span>
+              </div>
+
+              <div class="summary-total">
+                <span>Total payable</span>
+                <strong data-checkout-total>$0</strong>
+              </div>
+
+              <p class="checkout-summary__note" data-checkout-ship-note></p>
+
+              <ul class="checkout-trust">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="1.5"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>Demo order — no payment is taken</span></li>
+                <li>Complimentary standard delivery over $50</li>
+                <li>Saved orders live on this device only</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="GlowSkin home">
+            <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+            <span>
+              <span class="brand__name">GlowSkin</span>
+              <span class="brand__tag">Skin Atelier</span>
+            </span>
+          </a>
+          <p class="site-footer__blurb">Considered skincare, composed in small batches for luminous, healthy-looking skin — and the quiet pleasure of a daily ritual.</p>
+          <div class="site-footer__badges">
+            <span>Dermatologist tested</span>
+            <span>Cruelty free</span>
+            <span>Clean formulas</span>
+          </div>
+        </div>
+
+        <div>
+          <h3>Shop</h3>
+          <ul class="site-footer__links">
+            <li><a href="skincare.html">Skincare</a></li>
+            <li><a href="serums.html">Serums</a></li>
+            <li><a href="daily-care.html">Daily Care</a></li>
+            <li><a href="lip-care.html">Lip Care</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="bundles.html">Bundles</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html#bestsellers">Bestsellers</a></li>
+            <li><a href="index.html#ritual">The daily ritual</a></li>
+            <li><a href="index.html#new-arrivals">New arrivals</a></li>
+            <li><a href="index.html#glow-club">The Glow Club</a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__care">
+          <h3>Client care</h3>
+          <p>Complimentary shipping over $50, with 30-day returns on every order.</p>
+          <a class="mail" href="mailto:care@glowskin.com">care@glowskin.com</a>
+          <p class="site-footer__hours">Monday–Friday · 9–17 CET</p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© 2026 GlowSkin. All rights reserved.</span>
+        <span>Considered skincare, made for the daily ritual.</span>
+        <a href="#main" data-to-top>Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <div class="backdrop" data-close-panels></div>
+
+  <div class="search-panel" data-search-panel role="dialog" aria-modal="true" aria-label="Search" inert>
+    <div class="search-panel__inner">
+      <div class="search-panel__bar">
+        <p class="eyebrow eyebrow--plain">Search GlowSkin</p>
+        <button class="icon-btn" type="button" data-close-panels aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        <input type="search" placeholder="Search formulas, ingredients, concerns…" aria-label="Search products" data-search-input data-autofocus>
+      </div>
+      <div class="search-hints">
+        <span>Try</span>
+        <button type="button" data-search-term="Vitamin C">Vitamin C</button>
+        <button type="button" data-search-term="Hydration">Hydration</button>
+        <button type="button" data-search-term="Niacinamide">Niacinamide</button>
+        <button type="button" data-search-term="Lip care">Lip care</button>
+        <button type="button" data-search-term="Bundles">Bundles</button>
+      </div>
+      <p class="search-count" data-search-count aria-live="polite"></p>
+      <div class="search-results" data-search-results></div>
+      <div class="search-empty" data-search-empty hidden>
+        <strong>No formulas found</strong>
+        <p>Try a different ingredient or concern — or explore the full collection.</p>
+        <a class="link-arrow" href="skincare.html">Shop all skincare <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="bag-drawer" data-bag-drawer role="dialog" aria-modal="true" aria-label="Shopping bag" inert>
+    <div class="bag-drawer__head">
+      <h2>Your Bag <span data-bag-count-label>0</span></h2>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <div class="bag-drawer__body" data-bag-items></div>
+    <div class="bag-drawer__foot" data-bag-foot>
+      <div class="ship-meter">
+        <p data-ship-text></p>
+        <div class="ship-meter__track"><div class="ship-meter__fill" data-ship-fill></div></div>
+      </div>
+      <div class="bag-subtotal"><span>Subtotal</span><strong data-bag-subtotal>$0</strong></div>
+      <p class="bag-note">Shipping is calculated at checkout. Checkout opens with our next release.</p>
+    </div>
+  </aside>
+
+  <div class="mobile-menu" data-mobile-menu role="dialog" aria-modal="true" aria-label="Menu" inert>
+    <div class="mobile-menu__head">
+      <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span class="brand__name">GlowSkin</span>
+      </span>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close menu" data-autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <button class="mobile-menu__search" type="button" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+      Search the collection
+    </button>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="index.html">Home <small>01</small></a>
+      <a href="skincare.html">Skincare <small>02</small></a>
+      <a href="serums.html">Serums <small>03</small></a>
+      <a href="daily-care.html">Daily Care <small>04</small></a>
+      <a href="lip-care.html">Lip Care <small>05</small></a>
+      <a href="hair-care.html">Hair Care <small>06</small></a>
+      <a href="bundles.html">Bundles <small>07</small></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span>Complimentary shipping over $50</span>
+      <a href="mailto:care@glowskin.com">care@glowskin.com</a>
+    </div>
+  </div>
+  <script src="Assets/js/config.js"></script>
+  <script src="Assets/vendor/supabase.js"></script>
+  <script src="Assets/js/backend.js"></script>
+  <script src="Assets/js/boot.js"></script>
+</body>
+
+</html>

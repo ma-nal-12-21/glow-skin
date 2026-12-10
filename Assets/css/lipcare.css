@@ -1,0 +1,17 @@
+/* Lip care — soft rose accent */
+
+.page-lip .collection-hero__media {
+  background: #f2dcd6;
+}
+
+.page-lip .collection-hero__media img {
+  object-position: center 45%;
+}
+
+.page-lip .product-card__eyebrow {
+  color: var(--blush-deep);
+}
+
+.page-lip .benefit__num {
+  color: var(--blush-deep);
+}

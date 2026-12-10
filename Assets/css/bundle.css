@@ -1,0 +1,21 @@
+/* Bundles & gift sets — quiet gold accent */
+
+.page-bundles .collection-hero__media {
+  background: #ede2d1;
+}
+
+.page-bundles .bundle-type-card {
+  background: var(--cream);
+}
+
+.page-bundles .bundle-type-card:nth-child(2) {
+  background: var(--sage-soft);
+}
+
+.page-bundles .bundle-type-card:nth-child(3) {
+  background: #f2e2dd;
+}
+
+.page-bundles .bundle-type-card__num {
+  color: var(--gold);
+}

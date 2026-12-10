@@ -1,0 +1,17 @@
+/* Serums collection — blush accent */
+
+.page-serums .collection-hero__media {
+  background: var(--blush);
+}
+
+.page-serums .collection-hero__media img {
+  object-position: center 40%;
+}
+
+.page-serums .product-card__eyebrow {
+  color: var(--blush-deep);
+}
+
+.page-serums .chip:hover {
+  border-color: var(--blush-deep);
+}

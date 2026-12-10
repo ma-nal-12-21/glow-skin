@@ -1,0 +1,17 @@
+/* Skincare collection — sage accent */
+
+.page-skincare .collection-hero__media {
+  background: var(--sage-soft);
+}
+
+.page-skincare .collection-hero__media img {
+  object-position: center 45%;
+}
+
+.page-skincare .eyebrow {
+  color: var(--sage-deep);
+}
+
+.page-skincare .note-band {
+  border-top-color: var(--line);
+}

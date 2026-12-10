@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop targeted face serums for radiance, hydration, clarity and calm — concentrated, dermatologist-tested formulas for real results.">
+  <title>Face Serums | GlowSkin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/css/serum.css">
+  <link rel="stylesheet" href="Assets/css/responsive.css">
+</head>
+
+<body class="page-serums">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span class="announcement__aside">Complimentary shipping over $50</span>
+      <span class="announcement__center">15% off your first ritual — code <em>GLOW15</em></span>
+      <span class="announcement__aside">Free 30-day returns</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <button class="icon-btn nav-toggle" type="button" aria-label="Open menu" data-open-menu>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+
+      <a class="brand" href="index.html" aria-label="GlowSkin home">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span>
+          <span class="brand__name">GlowSkin</span>
+          <span class="brand__tag">Skin Atelier</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="serums.html" aria-current="page">Serums</a>
+        <a href="daily-care.html">Daily Care</a>
+        <a href="lip-care.html">Lip Care</a>
+        <a href="hair-care.html">Hair Care</a>
+        <a href="bundles.html">Bundles</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search" data-open-search>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Open shopping bag" data-open-bag>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 8h12l1 13H5L6 8Z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+          <span class="bag-count" data-bag-count data-empty="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <nav class="breadcrumbs container" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span aria-current="page">Serums</span>
+    </nav>
+
+    <header class="collection-hero container">
+      <div class="collection-hero__copy">
+        <p class="eyebrow">The serum edit</p>
+        <h1>Concentrated, never complicated.</h1>
+        <p>Targeted formulas for radiance, hydration and calm — each one made to do a single job beautifully.</p>
+        <div class="collection-hero__meta">
+          <span>8 formulas</span>
+          <span>High-performance actives</span>
+          <span>Vegan</span>
+        </div>
+      </div>
+      <div class="collection-hero__media">
+        <img src="Assets/images/serum2.jfif" alt="A clear glass hydrating serum with a dropper" fetchpriority="high">
+      </div>
+    </header>
+
+    <section class="section section--tight" aria-label="Serums">
+      <div class="container">
+        <div class="toolbar">
+          <p class="toolbar__count"><strong data-count-for="grid-serums">8</strong> formulas</p>
+          <label class="toolbar__sort">
+            Sort by
+            <select class="select" data-sort="grid-serums" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price · low to high</option>
+              <option value="price-desc">Price · high to low</option>
+              <option value="rating">Top rated</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid" id="grid-serums" data-collection="serums" data-reveal></div>
+      </div>
+    </section>
+
+    <section class="container note-band" aria-labelledby="note-title">
+      <div>
+        <img src="Assets/images/serum.jfif" alt="A close-up of golden facial serum" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Layer with intention</p>
+        <blockquote id="note-title">“One good serum, used well, is worth more than ten forgotten.”</blockquote>
+        <p>Apply to damp skin, press in with the palms, then seal with moisturiser. In the morning, always finish with SPF — the quiet step that protects everything else.</p>
+        <a class="link-arrow note-band__link" href="daily-care.html">Complete your ritual <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg></a>
+      </div>
+    </section>
+    <section class="newsletter" id="glow-club" aria-labelledby="newsletter-title">
+      <div class="newsletter__inner">
+        <div>
+          <p class="eyebrow">The Glow Club</p>
+          <h2 id="newsletter-title">A little more glow, in your inbox.</h2>
+          <p>Early access to new formulas, considered rituals and 15% off your first order. No noise — just the good things.</p>
+        </div>
+        <div>
+          <form class="newsletter__form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button class="btn btn--dark" type="submit">
+              Join
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg>
+            </button>
+          </form>
+          <p class="form-msg" data-form-msg aria-live="polite"></p>
+          <p class="newsletter__note">By subscribing you agree to receive GlowSkin news. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="GlowSkin home">
+            <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+            <span>
+              <span class="brand__name">GlowSkin</span>
+              <span class="brand__tag">Skin Atelier</span>
+            </span>
+          </a>
+          <p class="site-footer__blurb">Considered skincare, composed in small batches for luminous, healthy-looking skin — and the quiet pleasure of a daily ritual.</p>
+          <div class="site-footer__badges">
+            <span>Dermatologist tested</span>
+            <span>Cruelty free</span>
+            <span>Clean formulas</span>
+          </div>
+        </div>
+
+        <div>
+          <h3>Shop</h3>
+          <ul class="site-footer__links">
+            <li><a href="skincare.html">Skincare</a></li>
+            <li><a href="serums.html">Serums</a></li>
+            <li><a href="daily-care.html">Daily Care</a></li>
+            <li><a href="lip-care.html">Lip Care</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="bundles.html">Bundles</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html#bestsellers">Bestsellers</a></li>
+            <li><a href="index.html#ritual">The daily ritual</a></li>
+            <li><a href="index.html#new-arrivals">New arrivals</a></li>
+            <li><a href="index.html#glow-club">The Glow Club</a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__care">
+          <h3>Client care</h3>
+          <p>Complimentary shipping over $50, with 30-day returns on every order.</p>
+          <a class="mail" href="mailto:care@glowskin.com">care@glowskin.com</a>
+          <p class="site-footer__hours">Monday–Friday · 9–17 CET</p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© 2026 GlowSkin. All rights reserved.</span>
+        <span>Considered skincare, made for the daily ritual.</span>
+        <a href="#main" data-to-top>Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <div class="backdrop" data-close-panels></div>
+
+  <div class="search-panel" data-search-panel role="dialog" aria-modal="true" aria-label="Search" inert>
+    <div class="search-panel__inner">
+      <div class="search-panel__bar">
+        <p class="eyebrow eyebrow--plain">Search GlowSkin</p>
+        <button class="icon-btn" type="button" data-close-panels aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+        <input type="search" placeholder="Search formulas, ingredients, concerns…" aria-label="Search products" data-search-input data-autofocus>
+      </div>
+      <div class="search-hints">
+        <span>Try</span>
+        <button type="button" data-search-term="Vitamin C">Vitamin C</button>
+        <button type="button" data-search-term="Hydration">Hydration</button>
+        <button type="button" data-search-term="Niacinamide">Niacinamide</button>
+        <button type="button" data-search-term="Lip care">Lip care</button>
+        <button type="button" data-search-term="Bundles">Bundles</button>
+      </div>
+      <p class="search-count" data-search-count aria-live="polite"></p>
+      <div class="search-results" data-search-results></div>
+      <div class="search-empty" data-search-empty hidden>
+        <strong>No formulas found</strong>
+        <p>Try a different ingredient or concern — or explore the full collection.</p>
+        <a class="link-arrow" href="skincare.html">Shop all skincare <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" /></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="bag-drawer" data-bag-drawer role="dialog" aria-modal="true" aria-label="Shopping bag" inert>
+    <div class="bag-drawer__head">
+      <h2>Your Bag <span data-bag-count-label>0</span></h2>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <div class="bag-drawer__body" data-bag-items></div>
+    <div class="bag-drawer__foot" data-bag-foot>
+      <div class="ship-meter">
+        <p data-ship-text></p>
+        <div class="ship-meter__track"><div class="ship-meter__fill" data-ship-fill></div></div>
+      </div>
+      <div class="bag-subtotal"><span>Subtotal</span><strong data-bag-subtotal>$0</strong></div>
+      <p class="bag-note">Shipping is calculated at checkout. Checkout opens with our next release.</p>
+    </div>
+  </aside>
+
+  <div class="mobile-menu" data-mobile-menu role="dialog" aria-modal="true" aria-label="Menu" inert>
+    <div class="mobile-menu__head">
+      <span class="brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M12 2.5c2 3.1 2 5.9 0 9.5-2-3.6-2-6.4 0-9.5Z" />
+          <path d="M21.5 12c-3.1 2-5.9 2-9.5 0 3.6-2 6.4-2 9.5 0Z" />
+          <path d="M12 21.5c-2-3.1-2-5.9 0-9.5 2 3.6 2 6.4 0 9.5Z" />
+          <path d="M2.5 12c3.1-2 5.9-2 9.5 0-3.6 2-6.4 2-9.5 0Z" />
+        </svg>
+        <span class="brand__name">GlowSkin</span>
+      </span>
+      <button class="icon-btn" type="button" data-close-panels aria-label="Close menu" data-autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <button class="mobile-menu__search" type="button" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m16.5 16.5 4 4" /></svg>
+      Search the collection
+    </button>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="index.html">Home <small>01</small></a>
+      <a href="skincare.html">Skincare <small>02</small></a>
+      <a href="serums.html" aria-current="page">Serums <small>03</small></a>
+      <a href="daily-care.html">Daily Care <small>04</small></a>
+      <a href="lip-care.html">Lip Care <small>05</small></a>
+      <a href="hair-care.html">Hair Care <small>06</small></a>
+      <a href="bundles.html">Bundles <small>07</small></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span>Complimentary shipping over $50</span>
+      <a href="mailto:care@glowskin.com">care@glowskin.com</a>
+    </div>
+  </div>
+  <script src="Assets/js/config.js"></script>
+  <script src="Assets/vendor/supabase.js"></script>
+  <script src="Assets/js/backend.js"></script>
+  <script src="Assets/js/boot.js"></script>
+</body>
+
+</html>

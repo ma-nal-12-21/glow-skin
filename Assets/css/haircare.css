@@ -1,0 +1,13 @@
+/* Hair care — taupe accent */
+
+.page-hair .collection-hero__media {
+  background: #e6dccd;
+}
+
+.page-hair .collection-hero__media img {
+  object-position: center 35%;
+}
+
+.page-hair .collection-hero__copy .eyebrow {
+  color: #8a7157;
+}
